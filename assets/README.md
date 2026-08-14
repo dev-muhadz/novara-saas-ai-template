@@ -1,0 +1,2 @@
+# Assets
+The hero dashboard is CSS/HTML so the template has no image dependency. Add properly licensed product screenshots, logos or illustrations here. Prefer optimized WebP/AVIF assets for production.
